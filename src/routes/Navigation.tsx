@@ -6,7 +6,6 @@ import {
 } from 'react-router'; 
 
 import logo from '../assets/logo.svg';
-import { ShoppingPage } from '../component-patterns/pages/ShoppingPage';
 
 export const Navigation = () => {
     return (
@@ -21,7 +20,7 @@ export const Navigation = () => {
                     className={({ isActive }) => isActive ? 'nav-active' : ''}
                     end  
                 >
-                    Shop
+                    Home
                 </NavLink>
                 </li>
                 <li>
@@ -56,7 +55,7 @@ export const Navigation = () => {
             />
             <Route 
                 path="/" 
-                element={<ShoppingPage />}
+                element={<h1>Home</h1>}
             />
             </Routes>
         </div>
