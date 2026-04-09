@@ -6,6 +6,7 @@ import {
 } from 'react-router'; 
 
 import logo from '../assets/logo.svg';
+import { RegisterPage, FormikBasicPage, FormikYupPage, FormikComponents, FormikAbstract } from '../forms/pages';
 
 export const Navigation = () => {
     return (
@@ -16,20 +17,41 @@ export const Navigation = () => {
             <ul>
                 <li>
                 <NavLink 
-                    to="/" 
+                    to="/register" 
                     className={({ isActive }) => isActive ? 'nav-active' : ''}
                     end  
                 >
-                    Home
+                    Register Page
                 </NavLink>
                 </li>
                 <li>
                 <NavLink 
-                    to="/about" 
+                    to="/formik-basic" 
                     className={({ isActive }) => isActive ? 'nav-active' : ''}
                     end
                 >
-                    About
+                    Formik Basic
+                </NavLink>
+                <NavLink 
+                    to="/formik-yup" 
+                    className={({ isActive }) => isActive ? 'nav-active' : ''}
+                    end
+                >
+                    Formik Yup
+                </NavLink>
+                <NavLink 
+                    to="/formik-com" 
+                    className={({ isActive }) => isActive ? 'nav-active' : ''}
+                    end
+                >
+                    Formik Component
+                </NavLink>
+                <NavLink 
+                    to="/formik-abs" 
+                    className={({ isActive }) => isActive ? 'nav-active' : ''}
+                    end
+                >
+                    Formik Abstract
                 </NavLink>
                 </li>
                 <li>
@@ -46,16 +68,28 @@ export const Navigation = () => {
 
             <Routes>  
             <Route 
+                path="/register" 
+                element={<RegisterPage />}  
+            />
+            <Route 
+                path="/formik-basic" 
+                element={<FormikBasicPage />}
+            />
+            <Route 
+                path="/formik-yup" 
+                element={<FormikYupPage />}
+            />
+            <Route 
+                path="/formik-com" 
+                element={<FormikComponents />}
+            />
+            <Route 
+                path="/formik-abs" 
+                element={<FormikAbstract />}
+            />
+            <Route 
                 path="/about" 
-                element={<h1>About</h1>}  
-            />
-            <Route 
-                path="/users" 
-                element={<h1>Users</h1>}
-            />
-            <Route 
-                path="/" 
-                element={<h1>Home</h1>}
+                element={<h1>About</h1>}
             />
             </Routes>
         </div>
